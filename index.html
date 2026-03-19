@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="title">
+    <h1>Snake Game</h1>
+    <p>A classic game with a tech twist</p>
+  </div>
+
+  <div class="hud">
+    <div class="score-box">
+      <span>Score:</span>
+      <span id="score">0</span>
+    </div>
+    <div class="highscore-box">
+      <span>High Score:</span>
+      <span id="highscore">0</span>
+    </div>
+  </div>
+
+  <div id="game-layout">
+    <div id="game-board"></div>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <h2>Press any key to start</h2>
+  </div>
+
+  <script src="src/game.js"></script>
+  <script src="src/snake.js"></script>
+  <script src="src/input.js"></script>
+  <script src="src/utils.js"></script>
+
+</body>
+</html>
